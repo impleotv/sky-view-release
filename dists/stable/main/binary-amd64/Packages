@@ -374,6 +374,21 @@ Description: SkyView docker-compose bundle
  SkyView packaged with Docker Compose and a systemd unit for host-managed deployments.
 
 Package: sky-view
+Version: 1.27.1
+Architecture: amd64
+Maintainer: SkyView Team <support@impleotv.com>
+Depends: docker.io | docker-ce | docker-engine, docker-compose-plugin | docker-compose, systemd, ca-certificates, python3
+Filename: pool/main/sky-view_1.27.1_amd64.deb
+Size: 5724672
+MD5sum: 745709eca73dd63ded24f7e501b64aa1
+SHA1: 48b48ba9c276af1682310c2d84677eadfc99c506
+SHA256: 6b85de4cfc5c2d57d29ea88e2bcc9e46db8f78bf14f66f2b693c12ce9d0f9d85
+Section: net
+Priority: optional
+Description: SkyView docker-compose bundle
+ SkyView packaged with Docker Compose and a systemd unit for host-managed deployments.
+
+Package: sky-view
 Version: 1.3.1
 Architecture: amd64
 Maintainer: SkyView Team <support@impleotv.com>

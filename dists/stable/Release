@@ -5,20 +5,20 @@ Codename: stable
 Architectures: amd64
 Components: main
 Description: SkyView APT repository
-Date: Wed, 25 Nov 2026 13:35:13 +0000
+Date: Tue, 01 Dec 2026 16:38:43 +0000
 MD5Sum:
- 62f1d579aa18fa57ba82e8f4b891e93a               38 Release
- 1e5149990d43329823387b12df8a8b64            31596 main/binary-amd64/Packages
- 8ca58825dd7c228d1422d2c76473b3d9             5671 main/binary-amd64/Packages.gz
+ bfedf93b8e63679ec57b98a2d51d9e2b               38 Release
+ 07ff85344eea32b1b0d047ba65bab44c            32204 main/binary-amd64/Packages
+ 9905101b60fe6bb7d373bf2543c16c52             5770 main/binary-amd64/Packages.gz
 SHA1:
- 73201d09f97244eaed57b2bb6ccef18f09e3d71a               38 Release
- d0e6074688d8871cd4ecb1c403ccfba3713e1a86            31596 main/binary-amd64/Packages
- 90a86c1b3b6c8c0ebf3334550ec53e1e04192989             5671 main/binary-amd64/Packages.gz
+ 88e9a5fd013d1570e7c17284c7eae3b9c543c838               38 Release
+ 6f1ab60e638eec29ec239ad2f1a6697ffcb42d40            32204 main/binary-amd64/Packages
+ 016f03d44a313397a05dc134ba14e59876dc8442             5770 main/binary-amd64/Packages.gz
 SHA256:
- 72ee2ebf5c12e493a0c3c6d282be46c97bf5b45ecd785f1efd9efa1551ef19fb               38 Release
- c74288951a660ea9dd04e53252ab9db781feee0beef721a01563c586f1b320db            31596 main/binary-amd64/Packages
- b3f921658b30bf6869b852e74c69c7dbe3870bc884b052f7f97d5ce2ffbfdb4e             5671 main/binary-amd64/Packages.gz
+ 35a0951c875d07f5106daaa2bc698163161225bbdb2f77fed43f1cff7188e08d               38 Release
+ df9d29bd7a889663c7c8342bc14f29217d8d481802904e61028dbd8eded0b7ab            32204 main/binary-amd64/Packages
+ 88a5870b7d59714242806f38c68a4eb39b86abc18955109c1badde469cfa468f             5770 main/binary-amd64/Packages.gz
 SHA512:
- 40c386d23a3d478631150326167a78d4d3ee9c7da02591d9a31fe7d8eb353766c0d9361412a3ad30d1991592efa4c6b41f1579eba1859fb19954999bd1fe5201               38 Release
- e0e306bbf57df1dd32c5b2152486c05fc00dfbe7718d16ee4e6aa94d5c34bcc3868f371c05a7488fd38c4ce9e0580bfea6102727de371199e34f14e495c107ba            31596 main/binary-amd64/Packages
- 772de605a42530da334130326b092092b2daa47714c93f0b52626101a19adcc419cdd0d8837abae5051a6750f1a5757201219416aadff4b61792aad3bd12f6ed             5671 main/binary-amd64/Packages.gz
+ 3bdcfebb2b531e7dbf7a243b5cc5fe8f4e1c35148ca897e1ffed44d857c14c4c3f08454a82e6ec50e95be197bc2f51946a5f308aee3085ae27c0f2624b2ef5a3               38 Release
+ 3b22ccf7166ac70942281f9872c6cb1249122cdc8caccce9826c2c125241fd8411d94ee95c1b7f07bf9a8edfa25fc96d210173dab1e8ec45e215112757102436            32204 main/binary-amd64/Packages
+ a00621cc1f28427936d987dcd986de4a16fb9cc77311821578e578146ad19882ce94f0c182073cf6a87946e6538cd630331b6f6edc27fa58c245180f0d257cc7             5770 main/binary-amd64/Packages.gz
